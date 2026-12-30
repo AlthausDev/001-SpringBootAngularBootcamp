@@ -2,7 +2,7 @@ name: Angular frontend validation
 
 on:
   push:
-    branches: [main]
+    branches: [master]
     paths:
       - 'demo-ng/**'
       - 'catalogo-front/**'
